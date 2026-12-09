@@ -114,7 +114,7 @@ div.stButton>button[kind="primary"]{background:linear-gradient(90deg,#7055e8,#a0
 </style> st
 """, unsafe_allow_html=True)
 
-if "user" not in.session_state:
+if "user" not in st.session_state:
     st.session_state.user = None
 if "last_output" not in st.session_state:
     st.session_state.last_output = None
