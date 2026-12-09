@@ -1,4 +1,3 @@
-
 # ContentHub
 
 ## Project Objective
