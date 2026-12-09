@@ -96,10 +96,25 @@ st.markdown("""
 [data-testid="stSidebar"] *{color:white}
 .main-title{font-size:36px;font-weight:800;color:#6c4ce8}
 div.stButton>button[kind="primary"]{background:linear-gradient(90deg,#7055e8,#a05bea);color:white;border:0;border-radius:10px}
-</style>
+/* Mobile responsive adjustments */
+@media screen and (max-width: 768px) {
+    .main .block-container {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+
+    .main-title {
+        font-size: 26px !important;
+    }
+
+    [data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap !important;
+    }
+}
+</style> st
 """, unsafe_allow_html=True)
 
-if "user" not in st.session_state:
+if "user" not in.session_state:
     st.session_state.user = None
 if "last_output" not in st.session_state:
     st.session_state.last_output = None
